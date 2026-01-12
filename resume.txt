@@ -1,0 +1,74 @@
+Name: John Carter
+Skills: C++, Data Structures, Git, Linux, Algorithms
+Experience (years): 2
+Education: Bachelor
+---
+Name: Sarah Kim
+Skills: Python, SQL, Git, Algorithms, Data Structures, C++
+Experience (years): 1
+Education: Bachelor
+---
+Name: Michael Smith
+Skills: Java, HTML, CSS
+Experience (years): 3
+Education: Bachelor
+---
+Name: Aisha Khan
+Skills: C++, Data Structures, Algorithms, Git, Linux, SQL, Python
+Experience (years): 4
+Education: Bachelor
+---
+Name: David Lee
+Skills: C, C++, Git, Data Structures
+Experience (years): 1
+Education: Bachelor
+---
+Name: Emily Chen
+Skills: Python, SQL, Data Analysis, Git
+Experience (years): 2
+Education: Master
+---
+Name: Naji Sibai
+Skills: C++, Python, Data Structures, Algorithms, Git, SQL, Linux
+Experience (years): 2
+Education: Bachelor
+---
+Name: Mobina Hosseini
+Skills: C++, Algorithms, Data Structures, Git, SQL, Linux, Machine Learning
+Experience (years): 3
+Education: Bachelor
+---
+Name: Arsh Syed
+Skills: C++, Git, HTML, Python
+Experience (years): 1
+Education: Bachelor
+---
+Name: Noor Almasri
+Skills: C++, SQL, Linux, Data Structures, Algorithms
+Experience (years): 2
+Education: Bachelor
+---
+Name: Ali Rahman
+Skills: Python, Machine Learning, SQL, TensorFlow
+Experience (years): 2
+Education: Master
+---
+Name: Isabella Lopez
+Skills: HTML, CSS, JavaScript, React, Git
+Experience (years): 1
+Education: Bachelor
+---
+Name: Jason Miller
+Skills: Java, Android, Kotlin, Git
+Experience (years): 3
+Education: Bachelor
+---
+Name: Omar Ahmed
+Skills: Linux, Networking, Python, Firewalls
+Experience (years): 2
+Education: Bachelor
+---
+Name: Chloe Brown
+Skills: UI/UX, JavaScript, React, CSS
+Experience (years): 1
+Education: Bachelor

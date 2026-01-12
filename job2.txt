@@ -1,0 +1,5 @@
+Title: Junior Data Engineer
+Required Skills: Python, SQL, ETL, Data Pipelines
+Preferred Skills: AWS, Docker, Linux
+Minimum Experience (years): 1
+Education: Bachelor

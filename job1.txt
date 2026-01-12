@@ -1,0 +1,5 @@
+Title: Junior Software Developer
+Required Skills: C++, Algorithms, Data Structures, Git
+Preferred Skills: Linux, SQL, Python
+Minimum Experience (years): 1
+Education: Bachelor

@@ -1,0 +1,5 @@
+Title: Web Developer
+Required Skills: HTML, CSS, JavaScript, Git
+Preferred Skills: React, Node.js, UI/UX
+Minimum Experience (years): 1
+Education: Bachelor
